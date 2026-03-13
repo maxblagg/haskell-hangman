@@ -1,6 +1,6 @@
 # Haskell Hangman GUI
 
-A terminal-based Hangman game written in Haskell, featuring a colorful ASCII interface and persistent guess tracking.
+A terminal-based Hangman game written in Haskell, featuring a colorful ASCII interface.
 
 ## Project Structure
 
